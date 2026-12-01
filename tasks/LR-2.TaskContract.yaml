@@ -1,0 +1,18 @@
+apiVersion: orun.io/v1
+kind: TaskContract
+metadata:
+  name: LR-2
+spec:
+  goal: Lantern Run is a playable Godot 4.7.2 game in game/, with Kenney CC0 assets credited on screen, the version on the title screen, and tooling/game/export.sh producing Windows, Linux and macOS zips locally.
+  affects:
+    - game
+    - tooling/game
+    - tasks
+    - .gitignore
+    - specs/epics/lantern-run-launch
+  doneWhen:
+    - tooling/game/export.sh produces lantern-run-<version>-{windows,linux,macos}.zip from a clean checkout
+    - the Linux build run with --smoke prints SMOKE OK and exits 0
+    - the title screen shows the version from game/version.txt
+    - the Credits screen credits Kenney with kenney.nl, and each Kenney pack's License.txt is in game/assets/kenney
+  gates: []

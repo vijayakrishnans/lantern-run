@@ -20,7 +20,7 @@ the site.
 
 | Field | Value |
 |-------|-------|
-| Status | Draft |
+| Status | In progress |
 | Cluster | **LR** (LR0–LR2) |
 | Owner(s) | `game/` (the Godot project) · `tooling/game/` (export + publish scripts) · `apps/web` (the site, component `default/lantern-run/web`) |
 | Builds on | `astro-boilerplate baseline-v7`: the Astro site on Workers + Static Assets, its stage/prod lanes and smoke |
@@ -35,6 +35,7 @@ the site.
 2. `implementation-plan.md`: the milestones and what "done" means for each
 3. `risks-and-open-questions.md`: what could go wrong and what was decided
 4. `IMPLEMENTATION-STATUS.md`: what actually shipped (kept distinct from intent)
+5. `BACKLOG.md` and `GAPS.md`: what is still to build, and what was not done and why
 
 ## Milestones at a glance
 
