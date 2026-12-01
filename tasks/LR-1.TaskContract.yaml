@@ -1,0 +1,12 @@
+apiVersion: orun.io/v1
+kind: TaskContract
+metadata:
+  name: LR-1
+spec:
+  goal: The lantern-run-launch epic doc set is on main as the design of record.
+  affects:
+    - specs/epics/lantern-run-launch
+    - tasks
+  doneWhen:
+    - specs/epics/lantern-run-launch holds README, design, implementation plan, risks and implementation status
+  gates: []
